@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "URL to QR Code",
+  "version": "1.0",
+  "description": "Convert current page URL to QR code",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Convert URL to QR Code"
+  },
+  "icons": {
+    "192": "icons/android-chrome-192x192.png",
+    "512": "icons/android-chrome-512x512.png",
+    "16": "icons/favicon-16x16.png",
+    "32": "icons/favicon-32x32.png"
+  }
+}
